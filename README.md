@@ -4,13 +4,13 @@ Canlı ders sırasında webcam görüntüsünden öğrencinin **dikkat / sıkıl
 
 ## Özellikler
 
-- 🎥 **Canlı webcam analizi** — OpenCV UI, EMA ile yumuşatılmış skorlar
-- 🧠 **İki çalışma modu**:
+-  **Canlı webcam analizi** — OpenCV UI, EMA ile yumuşatılmış skorlar
+-  **İki çalışma modu**:
   - Kural tabanlı (eğitim gerektirmez, anında çalışır)
   - Sinir ağı tabanlı (DAiSEE üzerinde fine-tune edilmiş ONNX / PyTorch)
-- 🌐 **REST API** (FastAPI) — görüntü yükle, JSON skorları ve öneri al
-- 👤 **MediaPipe yüz + poz** — baş yönü, gaze, EAR, MAR, smile, brow özellikleri
-- 🎯 **YOLOv8** ile vücut algılama (otomatik indirilir)
+-  **REST API** (FastAPI) — görüntü yükle, JSON skorları ve öneri al
+-  **MediaPipe yüz + poz** — baş yönü, gaze, EAR, MAR, smile, brow özellikleri
+-  **YOLOv8** ile vücut algılama (otomatik indirilir)
 
 ## Sınıflar
 
