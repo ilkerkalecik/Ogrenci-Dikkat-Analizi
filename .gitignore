@@ -1,0 +1,49 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.env
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+
+# --- Veri ve cache ---
+# DAiSEE (~15 GB, ayrı indirilir)
+data/DAiSEE/
+data/features/
+*.npz
+.cache/
+
+# --- Büyük model dosyaları (HuggingFace / Drive üzerinden indirilir) ---
+*.onnx
+*.bin
+*.pth
+models/enet_b0_8_best_afew.pt
+models/model.onnx
+models/wakee_reloaded.onnx
+models/pytorch_model.bin
+canli_ders_entegrasyon/models/model.onnx
+src/student_attention_api/models/*.onnx
+src/student_attention_api/models/*.bin
+
+# YOLO ilk çalıştırmada otomatik indirir
+yolov8n.pt
+
+# Ekran görüntüleri / geçici çıktılar
+snap_*.png
+*.log
+
+# Jupyter
+.ipynb_checkpoints/

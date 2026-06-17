@@ -1,0 +1,10 @@
+opencv-python>=4.10.0
+mediapipe>=0.10.21
+numpy>=1.26
+torch>=2.4
+torchvision>=0.19
+fer>=22.5.1
+moviepy>=1.0.3
+tqdm>=4.66
+scikit-learn>=1.5
+pandas>=2.2
